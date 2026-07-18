@@ -1,26 +1,39 @@
 @import "tailwindcss";
 
+/* Design tokens — see .claude/skills/frontend-design/SKILL.md.
+   Single cinematic dark theme (dark-mode-first site), sky-blue accent.
+   Semantic colors only; components never use raw hex values. */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #070c11;
+  --surface: #0d141c;
+  --surface-raised: #131d27;
+  --foreground: #f1f6fa;
+  --muted: #8fa3b3;
+  --faint: #506273;
+  --line: #1b2733;
+  --accent: #38bdf8;
+  --accent-hover: #7dd3fc;
+  --accent-contrast: #06222f;
 }
 
 @theme inline {
   --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
   --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-contrast: var(--accent-contrast);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-display: var(--font-bricolage);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
 }
