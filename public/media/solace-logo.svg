@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <circle cx="120" cy="112" r="74" fill="none" stroke="#f1f6fa" stroke-width="7"/>
+  <text x="120" y="140" text-anchor="middle" font-family="Georgia, serif" font-size="82" fill="#f1f6fa">S</text>
+  <circle cx="120" cy="24" r="7" fill="#38bdf8"/>
+  <text x="120" y="226" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" letter-spacing="10" fill="#8fa3b3">SOLACE</text>
+</svg>

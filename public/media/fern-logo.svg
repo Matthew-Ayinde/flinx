@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <path d="M120 40 v130" stroke="#070c11" stroke-width="9" stroke-linecap="round" fill="none"/>
+  
+    <path d="M120 64 q-34 -6 -44 -26" stroke="#070c11" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <path d="M120 64 q34 -6 44 -26" stroke="#070c11" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <path d="M120 92 q-28 -6 -36 -26" stroke="#070c11" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <path d="M120 92 q28 -6 36 -26" stroke="#070c11" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <path d="M120 120 q-22 -6 -28 -26" stroke="#070c11" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <path d="M120 120 q22 -6 28 -26" stroke="#070c11" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <path d="M120 148 q-16 -6 -20 -26" stroke="#070c11" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <path d="M120 148 q16 -6 20 -26" stroke="#070c11" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <text x="120" y="216" text-anchor="middle" font-family="Georgia, serif" font-size="24" letter-spacing="6" fill="#070c11">FERN &amp; CO.</text>
+</svg>

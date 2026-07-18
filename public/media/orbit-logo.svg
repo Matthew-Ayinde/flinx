@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <circle cx="120" cy="120" r="52" fill="none" stroke="#f1f6fa" stroke-width="9"/>
+  <ellipse cx="120" cy="120" rx="98" ry="34" fill="none" stroke="#8fa3b3" stroke-width="5" transform="rotate(-18 120 120)"/>
+  <circle cx="212" cy="92" r="10" fill="#38bdf8"/>
+  <text x="120" y="216" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" letter-spacing="10" fill="#8fa3b3">ORBIT</text>
+</svg>

@@ -1,6 +1,6 @@
+import Image from "next/image";
 import type { ReactNode } from "react";
 import { Stagger, StaggerItem } from "./motion";
-import { PlayIcon } from "./icons";
 
 /** Eyebrow → heading → optional lead, with staggered entrance. */
 export function SectionHeader({
@@ -86,8 +86,8 @@ export function SecondaryLink({
   );
 }
 
-/** Aspect-ratio-reserved placeholder for media that isn't shot/exported yet.
-    Swap by dropping the real file at the printed /media path. */
+/** Aspect-ratio-reserved frame for /media assets. The files in /public/media
+    are generated placeholders — swap by dropping the real file at the same path. */
 export function MediaPlaceholder({
   src,
   aspect,
@@ -103,29 +103,32 @@ export function MediaPlaceholder({
   tone?: "dark" | "light";
   className?: string;
 }) {
-  const toneClasses =
-    tone === "light"
-      ? "bg-foreground text-background"
-      : "bg-surface-raised text-faint";
+  const isSvg = src.endsWith(".svg");
+  const toneClasses = tone === "light" ? "bg-foreground" : "bg-surface-raised";
   return (
     <div
-      role="img"
-      aria-label={label ?? `Placeholder for ${src}`}
-      className={`relative flex ${aspect} w-full items-center justify-center overflow-hidden ${toneClasses} ${className}`}
+      className={`relative ${aspect} w-full overflow-hidden ${toneClasses} ${className}`}
     >
-      {/* subtle cinematic vignette so placeholder frames don't read flat */}
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_20%,var(--accent)_0%,transparent_55%)] opacity-[0.07]" />
-      <div className="flex flex-col items-center gap-2 p-4 text-center">
-        {video ? (
-          <span className="flex size-12 items-center justify-center rounded-full border border-current/30">
-            <PlayIcon className="size-5 translate-x-px" />
-          </span>
-        ) : null}
-        <span className="font-mono text-[10px] uppercase tracking-widest opacity-70">
-          placeholder
-        </span>
-        <span className="font-mono text-xs break-all opacity-90">{src}</span>
-      </div>
+      {video ? (
+        // Static first frame; playback happens in the hover preview / lightbox.
+        <video
+          src={src}
+          muted
+          playsInline
+          preload="metadata"
+          aria-label={label}
+          className="absolute inset-0 h-full w-full object-cover"
+        />
+      ) : (
+        <Image
+          src={src}
+          alt={label ?? ""}
+          fill
+          unoptimized={isSvg}
+          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+          className={isSvg ? "object-contain p-8" : "object-cover"}
+        />
+      )}
     </div>
   );
 }

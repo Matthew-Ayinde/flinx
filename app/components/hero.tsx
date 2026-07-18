@@ -1,9 +1,10 @@
+import { AutoplayClip } from "./autoplay-clip";
 import { Reveal, Stagger, StaggerItem } from "./motion";
 import { PrimaryLink, SecondaryLink } from "./ui";
 import { PlayIcon } from "./icons";
 
-/* Placeholder clips for the hero background grid.
-   Swap for real muted looping previews in /public/media. */
+/* Generated placeholder clips for the hero background grid.
+   Swap for real muted looping previews in /public/media (same names). */
 const heroClips = [
   "/media/hero-clip-1.mp4",
   "/media/hero-clip-2.mp4",
@@ -29,10 +30,10 @@ export function Hero() {
                 i % 2 === 1 ? "translate-y-10" : ""
               }`}
             >
-              <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_30%_20%,var(--accent)_0%,transparent_55%)] opacity-10" />
-              <span className="absolute bottom-2 left-3 font-mono text-[10px] text-faint">
-                {clip}
-              </span>
+              <AutoplayClip
+                src={clip}
+                className="absolute inset-0 h-full w-full object-cover"
+              />
             </div>
           ))}
         </div>
